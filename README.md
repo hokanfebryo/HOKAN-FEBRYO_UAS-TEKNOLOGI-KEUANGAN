@@ -57,8 +57,6 @@ Arah harga emas harian sulit diprediksi hanya dari data harga dan volume.
 
 Python · Gradio · Plotly · pandas · NumPy · scikit-learn · SciPy · yfinance
 
-## Anggota kelompok
+## Nama & NIM
 
-- Nama – NIM
-- Nama – NIM
-- Nama – NIM
+- Hokan Febryo Arkananta - 12010223140017
