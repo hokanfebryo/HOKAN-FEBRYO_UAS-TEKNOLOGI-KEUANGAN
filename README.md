@@ -4,7 +4,6 @@ Proyek Lab Fintech: dashboard keuangan interaktif berbasis **Gradio** untuk mema
 (futures **GC=F**, Yahoo Finance, 4 Nov 2021 – 4 Nov 2026), sekaligus membandingkan **Logistic Regression**, **KNN**,
 dan **Random Forest** untuk memprediksi apakah harga emas **besok naik atau turun**.
 
-> Hanya untuk tugas kuliah, bukan saran investasi.
 
 ## Isi repository
 
